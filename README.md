@@ -1,6 +1,6 @@
 # Space Sweepers 🛰️
 
-**Step into orbit and clear dangerous space junk yourself — command a salvage ship, catch tumbling debris, and burn it up over Point Nemo.**
+**7,000+ tons of space debris are orbiting Earth — I wanted to understand how orbital debris removal actually works, so I built this game.**
 
 <p align="center">
   <a href="https://space-sweepers.pages.dev"><strong>Play Live (space-sweepers.pages.dev)</strong></a>
